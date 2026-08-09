@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.16)
+project(SharedLibrariesPractice VERSION 1.0 LANGUAGES CXX)
+
+# Set C++ Standards
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+# SHARED makes a .dll or .so instead
+add_library(csource SHARED csource.cpp)
